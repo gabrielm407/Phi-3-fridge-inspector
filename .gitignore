@@ -1,0 +1,13 @@
+# Ignore the virtual environment folders
+phi3_vision_env/
+phi3_stable/
+venv/
+__pycache__/
+
+# Ignore the massive AI model
+phi3-model/
+
+# Ignore user images (optional, keep if you want a sample image)
+*.jpg
+*.png
+!fridge_contents.jpg  # This line says "Ignore all JPGs EXCEPT this one sample"

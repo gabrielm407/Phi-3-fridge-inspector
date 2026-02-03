@@ -1,0 +1,4 @@
+onnxruntime-genai==0.4.0
+pillow
+numpy
+huggingface-hub
